@@ -1,0 +1,5 @@
+.worktrees/
+.claude/
+docs/
+dist/
+node_modules/
